@@ -310,6 +310,7 @@
         return U.hslToHex(rng() * 360, 0.35 + rng() * 0.6, l);
       }
       case 'gradient':
+        if (Array.isArray(p.random) && p.random.length) return p.random[Math.floor(rng() * p.random.length)];
         return PG.randomGradient(rng);
       case 'palette': {
         if (Array.isArray(p.random) && p.random.length) return p.random[Math.floor(rng() * p.random.length)];
